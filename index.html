@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="converter-container">
+        <header class="text-center">
+            <h1><i class="fas fa-thermometer-half"></i> Temperature Converter</h1>
+        </header>
+
+        <main>
+            <div class="input-group">
+                <label for="tempInput">Enter Temperature:</label>
+                <input type="number" id="tempInput" placeholder="e.g. 98.6" step="any">
+            </div>
+
+            <div class="row">
+                <div class="input-group half-width">
+                    <label for="fromUnit">From:</label>
+                    <select id="fromUnit">
+                        <option value="Celsius">Celsius</option>
+                        <option value="Fahrenheit">Fahrenheit</option>
+                        <option value="Kelvin">Kelvin</option>
+                    </select>
+                </div>
+                <div class="input-group half-width">
+                    <label for="toUnit">To:</label>
+                    <select id="toUnit">
+                        <option value="Celsius">Celsius</option>
+                        <option value="Fahrenheit" selected>Fahrenheit</option>
+                        <option value="Kelvin">Kelvin</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="button-group">
+                <button id="convertBtn" class="btn btn-primary">Convert</button>
+                <button id="clearBtn" class="btn btn-danger">Clear</button>
+            </div>
+
+            <div class="result-box">
+                <span class="result-label">Converted Result:</span>
+                <span id="resultText" class="result-value">---</span>
+            </div>
+        </main>
+
+        <div class="history-section">
+            <h3>Conversion History:</h3>
+            <div class="history-container">
+                <ul id="historyList"></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
